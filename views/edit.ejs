@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+    <div class="index">
+        <a href="/read">Read Users</a>
+        <h1>Update user</h1>
+        <form action="/update/<%= user._id%>" method="post">
+            <input type="text" placeholder="Username" name="username">
+            <input type="email" placeholder="Email" name="email">
+            <input type="text" placeholder="Image url" name="image"> 
+            <button type="submit">Update</button>
+        </form>
+    </div>
+</body>
+</html>
